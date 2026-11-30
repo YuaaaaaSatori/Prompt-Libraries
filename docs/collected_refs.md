@@ -2,13 +2,13 @@
 
 阿燐整理的提示词资料:对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 1257 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/general/collected_refs.jsonl.gz`。
+共 1285 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/general/collected_refs.jsonl.gz`。
 
 
-## 1 场景主题(94 条)
+## 1 场景主题(98 条)
 
 
-### 1.1 室内与居所场景(15)
+### 1.1 室内与居所场景(16)
 
 - **#212 室内场所细分与“无人背景图”写法** — [rin87 場所/風景のプロンプト集](https://rin87.com/sd-location-prompt/) · 教程/文章 · 许可标注:未标注
 - **#349 让“风”看得见：飘落物、窗帘、效果线** — [で、AIはなんて？ 風の表現のプロンプト集](https://ai-nante.com/ai-wind-prompt-guide/) · 教程/文章 · 许可标注:未标注
@@ -25,8 +25,9 @@
 - **#1364 “生活感的房间”分级写：先做一个普通的整洁房间，再按目标等级一点点加“使用过的痕迹”（读到一半的书、喝剩的马克杯、充电线、椅背上的外套）；物件要有“为什么在这里”且稍微摆歪；光用窗边亮、房间深处略暗的不均匀光；脏乱房要分污渍类型并写 not horror 防止变废墟** — [ミナ研 -AIギャル研究所-（night-rizin.com）](https://night-rizin.com/2026/05/14/ai%e7%94%bb%e5%83%8f%e7%94%9f%e6%88%90%e3%81%a7%e3%80%8c%e7%94%9f%e6%b4%bb%e6%84%9f%e3%81%ae%e3%81%82%e3%82%8b%e9%83%a8%e5%b1%8b%e3%80%8d%e3%82%92%e4%bd%9c%e3%82%8b%e6%96%b9%e6%b3%95%ef%bd%9c%e7%89%87/) · 教程/文章 · 许可标注:未标注
 - **#1397 同一个场景在多张图里“像同一个地方”：地点是四个各自漂移的变量——几何（窗跳到另一面墙）、光（方向与色温变了）、材质（橡木变胡桃木、大理石纹重画）、陈设（道具出现又消失）；先认出是哪一轴漂了再改，文字钉不住房间，就先做一张定稿“场景板”当每张图的参考** — [DesignerBox（designerbox.ai）](https://designerbox.ai/blog/keep-locations-consistent-ai-shots/) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5、6.4
 - **#1413 室内场景要写成“给摄影师的拍摄笔记”而不是家具清单：房间类型具体到“战前公寓的窄长厨房”＋机位高度、两三种“会对光起反应”的材质（带磨损走道的橡木地板、吃掠射光的石灰墙）、一个有方向的主光与时刻、镜头备注、一两处“有人住过的痕迹”（不是人，是证据）和一行排除项；构图故意不对称，一次只改一个变量** — [Orelon](https://orelon.ai/blog/ai-prompts-interior-design-short-film-storytelling) · 实测 · 许可标注:未标注
+- **#1614 室内/建筑场景按“空间类型＋主导几何＋机位与镜头＋三种关键材质＋时间与光的方向＋有没有人”写：先定机位（正面、对角、低位、抬高），材质只点名三样免得互相抢，日光要写开口、方向、软硬和影子长度，只有需要比例尺时才放人** — [krea2-wildcards（sjh9714.github.io，MIT）](https://sjh9714.github.io/krea2-wildcards/guides/krea2-interior-architecture-prompts/) · 仓库 · 许可标注:MIT · 次要子分类:1.5、2.2
 
-### 1.2 户外城市与自然场景(7)
+### 1.2 户外城市与自然场景(8)
 
 - **#305 红叶背景 11 式：公园/银杏/落叶/溪谷/庭园/夜间灯光** — [AI見本帳 『紅葉』のプロンプト見本](https://ai-mihon.com/article/20261020-a5c2ffc1) · 教程/文章 · 许可标注:未标注
 - **#306 红叶词的陷阱：tunnel 会变石隧道** — [AI見本帳 『紅葉』のプロンプト見本（タグの注意点）](https://ai-mihon.com/article/20261020-a5c2ffc1) · 教程/文章 · 许可标注:未标注
@@ -35,8 +36,9 @@
 - **#1001 印度婚礼/节庆照片编辑：一条提示只写一个仪式瞬间（haldi 姜黄礼、mehendi、sangeet 上 lehenga 旋成整圆、从正上方俯拍 mandap 的七步绕火 pheras、vidaai 送别；Diwali 点 diya 与灯串、Chhath 河坛黎明献祭、Sharad Purnima 月下 kheer、Dev Deepawali 瓦拉纳西河坛泥灯），写清每人穿什么、手在哪、光怎么落，并要求“冷静自然色”——避免整片橙色 golden glow 把红绸变棕、皮肤变塑料** — [WowPrompt Blog](https://wowprompt.in/blog/indian-wedding-ai-photo-editing-prompts) · 实测 · 许可标注:未标注 · 次要子分类:5.2
 - **#1302 场景提示只做少量“看得见的决定”：一个主视觉焦点＋看得出的动作或位置＋把地点、时段、光源连成一句（nächtliche Straße, violettes Neonlicht von rechts, nasser Asphalt），抽象词（hochwertig、magisch、modern）换成材质/形状/光；一次只改一个变量** — [KI Bilderstellen（kibilderstellen.de，德语）](https://kibilderstellen.de/anleitungen/ki-bilder-prompt-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5、5.1
 - **#1499 京都风/和风背景按主题成套写“正向＋对应负向”：神社鸟居、神社石阶、石板小巷、町家、和室缘侧、灯笼夕景、寺院五重塔、竹林、旅馆庭园九组；负向专门排除最容易混进来的现代城市、霓虹、西式建筑** — [えすなむら研究室](https://esunamura.com/research/background/) · 实测 · 许可标注:未标注 · 次要子分类:1.3、1.5
+- **#1613 Seedream v3 人像按类型调 guidance_scale：证件/职业头像 7–8、环境人像 6–8、创意艺术 5–7、时尚编辑 7–9、街拍纪实 5–7、棚拍 7–9；越低越自然、越高越精致可控；脸不对称时调到 8–9，皮肤太塑料时降到 6–7 并加皮肤质感词** — [Arteza Blog（arteza.ai）](https://arteza.ai/de/blog/seedream-v3-portrait-photography) · 实测 · 许可标注:未标注
 
-### 1.3 天气与季节(41)
+### 1.3 天气与季节(43)
 
 - **#151 季节画四要素：服装、母题、光线、天气统一** — [りんかイラスト 季節・天気タグガイド](https://rinkaillust.com/prompt-library/guide/season-weather/?lang=en) · 教程/文章 · 许可标注:未标注
 - **#152 天气天候标签 46 种一览** — [で、AIはなんて？ 天気・天候のプロンプト46種](https://ai-nante.com/weather-prompt-catalog/) · 教程/文章 · 许可标注:未标注
@@ -79,6 +81,8 @@
 - **#1436 日本便利店场景三要素：店内溢出的强荧光灯与店外黑暗的反差、大面玻璃与自动门的透明和倒影、日本特有细节（门口垃圾桶、杂志架、广告旗“のぼり”、缴费告示、自动售货机、热食柜、复印机、ATM、伞架）；只写 convenience store 常出美式加油站小店，要把 Japanese 放在开头** — [未来図書館（ai-gazouseisei.hatenablog.com）](https://ai-gazouseisei.hatenablog.com/entry/ai-image-generation-japanese-convenience-store-background-guide) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.2、1.5
 - **#1539 雨夜霓虹“电影剧照”场景四句就够：一个简单主体（一人一件长风衣）、地点四要素（雨、霓虹、小巷、夜）、积水倒映招牌、侧逆的轮廓光＋浅景深；换场景时保留三样——单一主体、一块会反光的表面、一束有方向的硬光** — [Slloy](https://slloy.com/blog/cinematic-neon-film-still) · 实测 · 许可标注:未标注 · 次要子分类:1.5、2.3
 - **#1586 服装用“wearing＋具体单品＋颜色＋材质＋版型”的英文写，按风格（休闲/正装/和装/制服）和季节成套给，配饰与发型、道具一起统一调性；只换上衣用局部重绘写“change top to …, keep skirt unchanged”，换衣不换姿势用 ControlNet 姿势参考** — [すうルーム（suu-room.com）](https://suu-room.com/stable-diffusion-fuku-prompt/) · 教程/文章 · 许可标注:未标注 · 次要子分类:4.1、4.2
+- **#1603 奇幻酒馆场景按“建筑结构→材料与家具→光源→人物活动→镜头与画幅”写满：细节要“有用途”才可信（斗篷挂在门口、食物配合适器皿、旅人靠在壁炉边、吧台给店主留通道）；大厅用 16:9＋24/28mm，私密小空间或高挑壁炉用 4:5/9:16；同一酒馆出多张就锁定壁炉、吧台、梁柱、楼梯、窗位只换时间天气人物机位** — [aibody.art（suno.aibody.art）](https://suno.aibody.art/50-fantasy-tavern-scene-prompts-for-ai-image-generators/) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.4、2.3
+- **#1619 环境定场镜头按“前景/中景/背景＋建筑身份＋使用痕迹＋天气空气＋关键物件＋机位＋光源与阴影形状＋色板”写：用三个具体地点细节替代泛称（“裂开的绿瓷砖、熄灭的发车牌、长椅下积水”胜过“废弃车站”），要让空间“可以走进去拍戏”** — [Aelia Vision（aeliavision.com）](https://aeliavision.com/prompt-templates-guide/) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.5、2.4
 
 ### 1.4 奇幻与节日主题(5)
 
@@ -117,10 +121,10 @@
 - **#1483 场景描述公式：时间地点＋一个空间锚点（门/楼梯/柜台/窗/车）＋一个影响人物行动的环境条件＋一个会改变的视觉事实；“压抑/繁华”这种氛围词翻译成低天花板、半熄的灯、关着的卷帘门** — [StarVeil AI](https://starveilai.com/zh/blog/ai-comic-scene-description-template) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.3、15.1
 - **#1515 地铁车厢场景按“通道中轴＋导线＋冷荧光＋背景乘客”搭：机位站在车厢中央通道、胸口高度，金属立杆、顶部扶手和天花板灯带向后门汇聚成隧道纵深；冷青色荧光为主、远处一点暖色，几位坐着的乘客虚化不互动；服装颜色呼应车厢光色** — [Alici](https://alici.ai/formulas/media/kakudrop/a33a6834-048d-4fef-ba5b-0ff1e675469d-chain-of-turns-subway-ai-portrait) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.3、6.1
 
-## 2 景别构图(213 条)
+## 2 景别构图(216 条)
 
 
-### 2.1 景别与取景(16)
+### 2.1 景别与取景(17)
 
 - **#6 景别与角度分轴 + 近景不写脚部（Anima/Illustrious 构图规则）** — [note.com mono.works](https://note.com/tasty_cougar8018/n/n713f5a8c1218) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、15.1
 - **#7 cowboy shot：最万能的取景** — [りんかワールド Prompt Library](https://rinkaillust.com/prompt/cowboy-shot/) · 教程/文章 · 许可标注:未标注
@@ -138,8 +142,9 @@
 - **#1570 下装按“版型＋颜色/图案＋材质＋品类＋细节”五格写（high-waisted, light blue, denim, skinny jeans, ripped at the knees）：牛仔、西裤、半裙、短裤、运动裤各有一套常用英文名；腿脚老画坏时改用全身或半身景别并在负面写 malformed legs** — [skyanman（Tistory 博客）](https://skyanman.tistory.com/199) · 教程/文章 · 许可标注:未标注 · 次要子分类:4.2、6.7
 - **#1576 景别用“画框边缘落在哪”来定比 medium 更准（framed from the waist up / head to toe），并把一场戏写成镜头清单：远景交代地点→近景随情绪推进→用插入特写（insert）或主观镜头打断节奏；每个镜头只改景别、角度、运动中的一两项** — [CinemaDrop（cinemadrop.com）](https://www.cinemadrop.com/blog/types-of-camera-shots) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2
 - **#1598 雨后湿发特写按六块写：主体与视角（侧脸特写）→ 头发与贴肤（深色湿发自然黏在皮肤上、不刻意造型）→ 面部水分（清晰细小水珠＋薄薄一层自然反光）→ 眼唇（真实眼部反光、唇部湿润但自然）→ 光线色调背景（柔光、偏冷、浅灰白虚化光斑）→ 风格清晰度（写实、超清、电影感直出）** — [KGQ.AI（kgq.ai）](https://kgq.ai/zh/prompt/prompt_bGmSYSp8YS4r0zaT) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.3、2.3
+- **#1608 构图先定“用途”再写镜头：按“图片用途→景别→机位高度→主体位置→留白→禁止裁切”的顺序写；主体位置、留白大小、留白里不许出现什么要拆成三句，裁切条件要点名“脸、手、关键物件不裁”，每次只改一个轴对比** — [gem.tips（gem.tips）](https://gem.tips/gpt-image-2-composition-camera-guide/) · 实测 · 许可标注:未标注 · 次要子分类:2.2、2.4
 
-### 2.2 机位与视角(68)
+### 2.2 机位与视角(69)
 
 - **#1 镜头角度 vs 景别：两个独立维度** — [Runway Resources](https://runway.com/resources/ai-camera-angle-shot-type-tips) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.1
 - **#2 垂直角度：from above / from below / 鸟瞰 / 虫瞻** — [Promgrammer Camera Angles](https://www.promgrammer.com/en/guides/camera-angles) · 实测 · 许可标注:未标注
@@ -209,8 +214,9 @@
 - **#1516 双人对打按“蓄力—命中—结果”三格拆成三张图，每张只画一个瞬间：一人写具体动作（重心在后脚、拳越过对手防守），另一人写清楚的反应状态；强弱用信号区分（占上风者直立、呼吸平稳、低机位；吃力者微弓、喘气、高机位），机位词放句首** — [Gootaku](https://gootaku.com/blog/action-manga-choreography-guide) · 实测 · 许可标注:未标注
 - **#1525 Seedream 5.0 三个版本按阶段挑：Flash 最快（1K/2K）打草稿、Pro 出定稿（1K/2K）、Lite 要 4K 时用；输出严格按设定画幅，提示开头先写“格式＋用途”并与画幅一致；没有机位控件，角度和景别写进提示前部；参考图 Pro/Flash 最多 10 张、Lite 14 张，每张写清用途** — [Cinemagiq](https://cinemagiq.com/resources/prompts/seedream-5) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4、17.3
 - **#1592 景别、机位、构图三张表一起用：景别写“画到哪里”（waist up、mid-thigh up、full-body shot），机位写“镜头朝哪看”（low angle shot, camera looking up），景别要和焦段匹配（特写 85–105mm、中景 50mm、全身 35/50mm、远景 24/35mm），并把景别放在提示词最前面；角度被忽略时删掉矛盾词（portrait＋bird's-eye view）再补一个物理线索** — [Solene Prompt（soleneprompt.com）](https://soleneprompt.com/blog/angulos-planos-camara-prompts-ia) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.1
+- **#1620 多人合影先排位再写词：先定人数、每人在左/中/右的固定位置、彼此距离与脸的相对大小、机位高度与裁切、身体朝向与肩线；提示词按“环境→人数→各自位置→服装姿势表情→光与机位→保留各自特征”分层写，并统一光向、焦点、色温和颗粒避免拼贴感** — [Symbol Inside（symbolinside.com）](https://symbolinside.com/how-to-create-consistent-ai-group-portraits/) · 实测 · 许可标注:未标注 · 次要子分类:6.1、16.1
 
-### 2.3 镜头焦段与景深(52)
+### 2.3 镜头焦段与景深(53)
 
 - **#11 景深与背景虚化：depth of field / bokeh** — [LULINAworks 构图词典](https://lulinaworks.com/dictionary/composition) · 教程/文章 · 许可标注:未标注
 - **#131 七种景深手法：焦点要和受光区重合** — [PixAI Blog 大師之路 Part 5（景深）](https://blog.pixai.art/zh/cinematic-lighting-depth-ai-art-zh/) · 教程/文章 · 许可标注:未标注
@@ -264,6 +270,7 @@
 - **#1517 相机当道具要先点名“哪一类相机”：vintage film camera 和 compact mirrorless with a small prime lens 外形差很多，不写类型模型会拼出怪异的混合体、多出零件；再写背带挂在脖子上、双手自然握持（一手握机身一手托镜头），并要求机身无品牌字样** — [PromptUp](https://usepromptup.com/prompts/photo-photographer-camera-portrait/) · 教程/文章 · 许可标注:未标注
 - **#1520 隔着玻璃拍特写要先给玻璃“分区”：雨珠和雨痕铺满前景当一层纵深，反光和暖色散景只放在画面四边、绝不压在对焦的那只眼睛上；只让一只眼清晰，脸的其余部分按距离自然虚化** — [Retext](https://www.retext.io/templates/scraped-through-the-glass-one-eye-in-focus) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.1、2.4
 - **#1529 电影感人像的光要写成“通告单”：先镜头焦段和光圈，再点名画面里的实景光源（台灯、霓虹、壁灯、仪表盘）当“有动机的主光”并给方向角，暗侧写“负补光”，要光晕就先给薄雾和亮源，最后一句定调色** — [Postcrest](https://postcrest.com/ai-image-prompts/best-ai-prompts-for-cinematic-portraits) · 教程/文章 · 许可标注:未标注
+- **#1624 “伸手抓镜头”强制透视（reachshot）：人物前倾、一只手直伸到镜头前，手因贴近镜头被夸张放大占据前景左下到中部；手刻意做成近距离虚焦、脸保持锐利，手指自然张开并要求解剖正确，4:5 竖幅** — [Omexa Prompts（prompts.omexaai.com）](https://prompts.omexaai.com/prompt/cinematic-hand-reachshot-portrait-full-prompt) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4、2.6
 
 ### 2.4 构图法则与画幅(63)
 
@@ -351,10 +358,10 @@
 - **#709 拜占庭圣像（Byzantine icon）：蛋彩画在木板上、抛光金箔底、正面静止人物与扁平光环、程式化的衣褶高光线和反向透视；不是彩色玻璃也不是文艺复兴写实** — [Director's Lookbook](https://directorslookbook.app/look/byzantine-icon/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.1、8.1
 - **#752 中世纪泥金装饰手抄本（illuminated manuscript）：金箔是必写项——没有 gold leaf 就只是“中世纪插画”；再写陈年犊皮纸、历史化首字母、藤蔓边框与页边怪兽、矿物颜料名和扁平透视，只写 medieval painting 会跑成文艺复兴油画** — [ArtStyles / pokanop AI Prompts / Morphic](https://artstyles.com/guides/how-to-draw-illuminated-manuscript-art-style) · 教程/文章 · 许可标注:未标注
 
-## 4 服装专项(66 条)
+## 4 服装专项(68 条)
 
 
-### 4.1 日常服饰与款式词典(36)
+### 4.1 日常服饰与款式词典(38)
 
 - **#72 n714 服装词库（上装/外套/和风/职业）** — [GitHub n714/stable-diffusion-prompt-library-zh_CN (MIT)](https://github.com/n714/stable-diffusion-prompt-library-zh_CN) · 仓库 · 许可标注:MIT
 - **#159 和服构文：[着物名],[带名],[装饰/材质],[纹样/氛围]** — [で、AIはなんて？ 和服プロンプトまとめ](https://ai-nante.com/kimono-prompts/) · 教程/文章 · 许可标注:未标注
@@ -392,6 +399,8 @@
 - **#1498 汉服按朝代写要先看四个部位：腰线高低、袖宽、领型、裙褶；唐＝裙系胸上、袖最宽、交领或圆领袍，宋＝窄袖、素色、外罩长褙子，明＝袄在裙外、立领配金属扣、马面裙，清代旗装（侧襟盘扣、无交领）不是汉服而是旗袍的源头** — [Chinese Clothing Guide](https://www.chineseclothingguide.com/hanfu-by-dynasty/) · 教程/文章 · 许可标注:未标注
 - **#1514 机能风（techwear）要写“看得见的构造”而不是“黑色衣服”：压胶接缝、防风门襟、可调袖口、抽绳锁扣、小腿处的扣带；外壳叠连帽衫、背心叠外壳、胸挂包压最上层的模块化层次；颜色以黑为主再到灰和橄榄绿，只在内衬、拉片或织带上出现一点功能色** — [PublicSelf](https://publicself.app/techwear-outfits) · 实测 · 许可标注:未标注
 - **#1538 叠穿最容易在三个“交界处”出错：领口（衬衫领被画成外套内衬）、袖口（毛衣袖口吞掉外套袖子结构）、前襟开合处；按“缺失/粘连/凭空多出”三类分别修，并写明每层的顺序、开合状态和露出边缘** — [CartVisual](https://cartvisual.com/guides/layered-outerwear-ai-images) · 教程/文章 · 许可标注:未标注 · 次要子分类:4.3、15.1
+- **#1602 服装要“逐部件写规格”：面料与克重、领子、门襟（带数量，如 five brass shank buttons）、口袋（带位置）、明线颜色；编辑图里每次都重复同一句“保持一致”清单，用 wearer's left 而不是 left 固定左右；不想要的文字要点名具体位置（领口内侧无标签），笼统的 no text 不够** — [Blurbly（blurbly.ai）](https://blurbly.ai/prompts/nano-banana-2-clothing) · 实测 · 许可标注:未标注 · 次要子分类:4.2
+- **#1618 穿搭图先定“场合”和“一件主导单品”：每层衣服写出可见的边界（衬衫下摆露出外套、大衣到小腿中部），只设一组主材质对比（厚呢 vs 光滑衬衫），用褶皱宽软/硬折当检查点；对比方案时固定姿势、取景、场景和光，只改一个穿搭关系** — [Flux 3 Tools（flux3.tools）](https://flux3.tools/ai-fashion-generator) · 实测 · 许可标注:未标注
 
 ### 4.2 面料与材质(26)
 
@@ -435,10 +444,10 @@
 
 - **#450 机甲少女：只写 mecha girl 不够，要把装甲、兵装、内部机构、推进器逐项点名** — [で、AIはなんて？ メカ少女を描くプロンプト集](https://ai-nante.com/mecha-girl-prompts/) · 教程/文章 · 许可标注:未标注
 
-## 5 光影氛围(156 条)
+## 5 光影氛围(158 条)
 
 
-### 5.1 光源与方向(72)
+### 5.1 光源与方向(74)
 
 - **#15 光线先给“来源”：窗光/侧光示例** — [DEV / Prompt Image Atlas](https://dev.to/promptimageatlas/midjourney-lighting-prompts-give-the-light-somewhere-to-come-from-41oe) · 实测 · 许可标注:未标注 · 次要子分类:5.6
 - **#53 Danbooru 光照标签分组 tag_group:lighting** — [Danbooru Wiki (社区维基，无明确开源许可，仅摘要+短标签)](https://danbooru.donmai.us/wiki_pages/tag_group:lighting) · 社区维基 · 许可标注:无明确许可(仅摘要/链接)
@@ -512,6 +521,8 @@
 - **#1577 把环境本身当灯来写：雪地光＝阴天柔冷日光＋雪面像大反光板把光向上补进下巴和面部暗部（要轻柔，别写成戏剧性底光），并同时保住雪面高光与脸部细节；雾光＝雾里水滴散射让远处反差降低、逆光或侧光让空气发亮，纵深靠渐变灰阶而不是清晰背景，脸不能被雾吞掉** — [Ehyong 风格实验室（ehyong.com）](https://ehyong.com/style-lab/lighting/zh/) · 教程/文章 · 许可标注:未标注 · 次要子分类:1.3
 - **#1587 写实场景按“主体在具体地点做什么→景别与镜头感→光源与时间→真实质感与小瑕疵”四句写，光源写窗光/阴天/吸顶灯/招牌灯而不是 cinematic lighting；交代环境时别把背景虚化太狠，再加一个平常又具体的生活细节（湿人行道、摆歪的椅子、充电线）去掉图库摆拍感** — [Gemini Omni 提示词库（geminiomniprompts.org）](https://geminiomniprompts.org/zh/blog/nano-banana-prompts-for-realistic-photos/) · 教程/文章 · 许可标注:未标注
 - **#1593 “cinematic lighting, 4k” 只会得到塑料蜡像皮肤：把光拆成三层写——光源向量（方向＋开尔文色温＋主辅光比）、空气介质（雾、蒸汽、灰尘让光束可见的丁达尔效应）、表面散射（皮肤次表面散射、湿路面各向异性反射、皮革微粗糙度），并给黑色电影百叶窗、赛博霓虹雨夜轮廓光、黄金时刻逆光三套配方** — [NavoKit（navokit.com）](https://www.navokit.com/en/blog/4k-cinematic-ai-video-volumetric-lighting-prompting) · 实测 · 许可标注:未标注
+- **#1609 把光写成“灯光方案（Plan Lumière）”而不是氛围形容词：按“意图→光源→方向→反差（留在暗部的东西）→色温→成像”五层写，六个决定是光源、光源大小、方向、明暗比、色温、成像；用 negative fill 指定哪一侧压暗，避免脸被均匀照平** — [CreativeAI.fr（creativeai.fr）](https://creativeai.fr/prompt-lumiere-ia-plan-lumiere/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.7
+- **#1625 光先于风格写：同一场景只改灯光句做对照——正面柔和自然光（均匀、低反差）、左侧强侧光（右脸可见阴影、高反差、雕塑感）、背光（肩部细轮廓光、前景偏暗、低调）；一次只用一个灯光概念，cinematic/dramatic 只定调不定光** — [Artlist Blog（artlist.io）](https://artlist.io/blog/ai-lighting-prompts/) · 实测 · 许可标注:未标注 · 次要子分类:5.7
 
 ### 5.2 时段与天空光(12)
 
@@ -618,7 +629,7 @@
 
 - **#348 风词 26 条件实测：fluttering 一词同时吹动裙子和头发** — [Kawaii Prompt Lab 風になびく髪と服 26条件検証](https://kawaiipromptlab.com/tips/wind-effect-descriptor-test/) · 实测 · 许可标注:未标注
 
-## 6 姿势动作(124 条)
+## 6 姿势动作(127 条)
 
 
 ### 6.1 站立与全身姿态(38)
@@ -662,7 +673,7 @@
 - **#1582 单人像姿势看三件事：手在做什么、身体朝向、重心在哪——身体转离镜头约 45°、重心放后脚让前膝微松前髋下沉、手臂与腰之间留空隙、额头微前下巴略收；手永远要有“任务”（插兜露拇指、轻触下颌、整理袖口），只给镜头看手的侧缘而不是手背或整个手掌** — [PoseLens（poselens.com）](https://poselens.com/guides/portrait-poses/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.5
 - **#1585 姿势从“支撑点”往上写：先说谁在承重（哪只脚、骨盆坐在座面哪里、肩或前臂靠在什么面上），再写躯干倾向与头部，最后才写情绪；动作只取一个瞬间（落地脚、后脚跟抬起、躯干转向、手的动作），左右用角色自己的左右，画面位置另写 on the left side of the image** — [Grow AI Skills（growaiskills.com）](https://growaiskills.com/learn/create-expressive-3d-characters-with-gpt-image-2-5/) · 教程/文章 · 许可标注:未标注
 
-### 6.2 坐姿(6)
+### 6.2 坐姿(7)
 
 - **#272 座法速查：座的地点×座法×多人座法** — [で、AIはなんて？ 座るプロンプト36集](https://ai-nante.com/sitting-prompts/) · 教程/文章 · 许可标注:未标注
 - **#273 座姿三要素 + 难出座法的补强词（实测）** — [web制作屋の画像生成AI研究部 座るポーズのプロンプト](https://img-gene-ai.raizzenet.com/image-generation-ai-prompts-for-sitting-poses/) · 实测 · 许可标注:未标注
@@ -670,6 +681,7 @@
 - **#837 蹲姿 squatting 变体：先分清“蹲（脚撑体重）”和“坐（臀撑体重）”，再用 膝/脚跟/手/上身 四个维度组合——knees to chest、heel pop、hand on own knee、slouching；浅蹲用 hands on own knees + bent over，痞子蹲用 slav squatting + knees apart + arms on knees** — [で、AIはなんて？ (ai-nante.com)](https://ai-nante.com/squatting-pose-prompts/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.5、6.7
 - **#995 一张全身照 → 白底 lookbook 姿势表：同人同装 7 个姿势（正面插兜、3/4 侧、行走、背面、坐方块、倚靠抱臂、整理袖口）或 6 格俯拍自拍风（张开双臂、手伸向镜头、蹲姿托腮、竖拇指、盘腿、插兜）；输入照要清晰、头到鞋、正对、身前无包或物体（模型照抄看到的服装、看不到的就编）** — [Imaginode](https://imaginode.ai/en/tools/lookbook-pose-sheet-ai) · 实测 · 许可标注:未标注 · 次要子分类:6.1
 - **#1321 坐姿不飘的写法：把“坐”拆成座具类型和高度＋膝/脚落点＋手放哪＋躯干倾向四件事，一条提示只写一个坐姿；高凳腿显长、低方墩膝盖弯得深、坐在椅沿前端要写双脚着地错开** — [ShootKits（shootkits.com）](https://shootkits.com/poses/seated-poses/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.7
+- **#1601 坐姿三要素：写“坐在哪里”（sitting on a wooden chair / on the floor with cushions / at a cafe table / on a park bench）＋“手放哪里”（hands resting on her lap、hands on the table、hands resting beside her）＋“姿态气氛”（relaxed、back straight）；脚别扭就切 upper body，地板坐姿崩就再加一个垫子或坐法词** — [AIイラスト・プロンプト図鑑（animeprompt.doorblog.jp）](https://animeprompt.doorblog.jp/archives/15833174.html) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.1
 
 ### 6.3 躺卧与睡姿(4)
 
@@ -698,7 +710,7 @@
 - **#1337 姿势先过“剪影测试”：涂黑后仍看得出动作、能指出哪条腿承重、肘膝腕离开身体轮廓、一个主光；动作线从头经脊柱到承重脚；动态姿势取“峰值前后半秒”；机位高度改变姿势比任何肢体词都大，要写出来** — [LazyKiwi Blog（lazykiwi.ai）](https://lazykiwi.ai/blog/pose-reference) · 实测 · 许可标注:未标注 · 次要子分类:6.1、6.7
 - **#1526 汗要写“原因＋位置＋重力”三件：一颗汗珠在发际线、因为台灯的热、慢慢顺太阳穴流下并带着一道高光；只挑两三个身体细节并各给理由（跑步后的汗、冷风里的鼻尖泛红、呼出的白气），无缘由的 glistening / dripping / glossy 会让整张脸变成油亮塑料** — [PromptWise](https://promptwise.com/prompts/realistic-ai-people-prompts/) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.3
 
-### 6.5 手部与手势(25)
+### 6.5 手部与手势(27)
 
 - **#68 n714 手势与手部姿势词库** — [GitHub n714/stable-diffusion-prompt-library-zh_CN (MIT)](https://github.com/n714/stable-diffusion-prompt-library-zh_CN) · 仓库 · 许可标注:MIT
 - **#231 手形与指势标签分组：握拳/一指/二指/三指/张开/双手** — [rin87 Stable Diffusion ポーズプロンプト集](https://rin87.com/sd-pose-prompt/) · 实测 · 许可标注:未标注
@@ -725,6 +737,8 @@
 - **#1469 “手拿商品”图要主动降难度：只要最简单的握法——商品平放在摊开的掌心或松松夹在两指之间，别写手指包住把手、交叉手指等复杂手势；画面裁到手本身、让商品当主角而不是手；出图逐项查手指数和长度比例、接触点是否陷进物体、手在物上和物在掌心的两道影子、皮肤是否过滑** — [Flami（flami.pro）](https://flami.pro/de/blog/produktfoto-mit-hand-ki) · 教程/文章 · 许可标注:未标注
 - **#1550 运动动作图先定“球在哪”：只画一个瞬间（击球前留空隙／击中时球贴拍面／击球后看随挥），再写拍子与握法、身体腾空还是着地；审图顺序是从球→拍面→拍喉→握把→手→腿→地面接触与影子（网球反手、低位正手、发球抛球三例）** — [Creati.ai](https://creati.ai/blog/ai-in-industries/ai-sports-photography-prompts-for-realistic-tennis-action/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.7、15.1
 - **#1595 坏手的根因是像素太少而不是负面词不够：全身图里手只占一小块，修法是遮罩手部→Masks to SEGS 把该区域放大到 512px→用 Flux 以 denoise 0.6–0.75、正向“two hands, five fingers”重绘，负面留空（Flux 不需要）；多余手指顽固时先在 Photopea 把怪形状涂掉再重跑** — [Anton Tenitsky（tenitsky.com）](https://tenitsky.com/guides/fix-ai-hands-comfyui/) · 教程/文章 · 许可标注:未标注 · 次要子分类:18.2
+- **#1605 手持道具先选“能解释动作的握法”再写接触点：小瓶用掌心托底、随行杯手指环抱杯身或穿过真实把手、按压瓶一手稳住一指按泵头、小配件用拇指与食指捏住合适的边；不必强求五指都可见，被物体挡住才自然；修图只点名出错的那一处关系** — [Panelly（panelly.app）](https://panelly.app/es/blog/hands-holding-products-ai-ads/) · 教程/文章 · 许可标注:未标注 · 次要子分类:13.1
+- **#1617 手部动作先给手“一个简单的差事”：放桌上、放腿上、插兜、整只手握一个杯子都容易；摸脸摸头发、十指相扣、拿手机/笔/筷子、比耶比心、手靠近镜头都难；修手时只选中那只手并按“谁的、哪边、在做什么”点名，两次不成就把手挪进口袋或出画** — [Prompt Seen（promptseen.com.co）](https://promptseen.com.co/blog/fix-hands-fingers-ai-photos/) · 实测 · 许可标注:未标注
 
 ### 6.6 双人与多人互动(15)
 
@@ -769,10 +783,10 @@
 - **#263 绕开姿势名的偏见：改写成身体的物理位置** — [Kawaii Prompt Lab（Muscular Woman Princess-Carrying a Man）](https://kawaiipromptlab.com/en/tips/muscular-woman-princess-carry/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.6
 - **#303 “coherent anatomy”无效：用具体手位稳定手指** — [Kawaii Prompt Lab coherent anatomy 検証](https://kawaiipromptlab.com/tips/coherent-anatomy-test/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.5
 
-## 7 表情眼神(82 条)
+## 7 表情眼神(84 条)
 
 
-### 7.1 基础情绪表情(44)
+### 7.1 基础情绪表情(45)
 
 - **#20 NovelAI V4.5 表情标签热门清单** — [tags.gallery](https://tags.gallery/v4-5/face) · 实测 · 许可标注:未标注
 - **#69 n714 表情词库（情绪与笑容细分）** — [GitHub n714/stable-diffusion-prompt-library-zh_CN (MIT)](https://github.com/n714/stable-diffusion-prompt-library-zh_CN) · 仓库 · 许可标注:MIT · 次要子分类:7.2
@@ -818,8 +832,9 @@
 - **#1522 表情按“情绪→看得见的动作→强度→场景”四步写，只挑一两处五官动作：强度用成对的弱/强词控制（gentle smile/broad smile、subdued sadness/tearful、mild surprise/wide-eyed、slight blush/visibly embarrassed）；改表情时构图和画风词一字不动、一次只调一处** — [AIラボ（あいラボコミュニティ）](https://ai-labo-ai.com/%e7%94%bb%e5%83%8f%e7%94%9f%e6%88%90ai%e3%81%ae%e8%a1%a8%e6%83%85%e3%83%bb%e6%84%9f%e6%83%85%e3%82%92%e6%8c%87%e5%ae%9a%e3%81%99%e3%82%8b%e5%91%aa%e6%96%87%e4%be%8b%ef%bd%9c%e8%87%aa%e7%84%b6%e3%81%aa/) · 实测 · 许可标注:未标注 · 次要子分类:7.2
 - **#1546 细微表情先“保护脸”再加情绪：把脸宽、下颌、眼距、鼻形、嘴宽、发际线写成固定的身份块，表情只动一两个区域，按四级阶梯往上加（0 级中性→1 级只动眼或眉→2 级眼＋闭口嘴→3 级眼＋颊＋嘴），别一句 look happy** — [Pippit](https://www.pippit.ai/blog/subtle-facial-expression-prompts) · 教程/文章 · 许可标注:未标注
 - **#1578 情绪特写别写“她非常恐惧、尖叫”：把表情写成一条链——触发点→眉眼嘴角→视线→最终状态，首帧用中性偏困惑而不是一上来就是终态，只写 2–3 个面部变化（眉头收紧、眼睛微睁、嘴唇轻抿），头部基本不动，并在负面里排除夸张表情和脸型变化** — [AI 短剧指南（guide.aimotionstudio.app）](https://guide.aimotionstudio.app/cases/techniques/emotional-closeup) · 实测 · 许可标注:未标注 · 次要子分类:7.4
+- **#1610 表情公式“[人物]＋[表情名]＋[眼睛：看哪里、睁多大]＋[眉]＋[嘴]＋[头与手]＋[光与镜头]”逐项写：眼神承担大部分情绪；眨眼要写明哪只眼闭、翻白眼要写虹膜朝哪，单侧小变化模型最容易漏；脸太小表情就丢，用近景** — [OpenArt Blog（openart.ai）](https://openart.ai/de/blog/midjourney-prompts-for-facial-expression/) · 教程/文章 · 许可标注:未标注
 
-### 7.2 笑容与害羞红晕(7)
+### 7.2 笑容与害羞红晕(8)
 
 - **#21 害羞红晕强度分级** — [マヨナカログ（搜索摘要）](https://mayonaka-blog.com/novelai-facial-expression/) · 教程/文章 · 许可标注:未标注
 - **#254 笑容强度阶梯：嘴角→露齿→身体动起来** — [で、AIはなんて？ 笑う・笑顔の表情プロンプト集](https://ai-nante.com/smile-prompts/) · 教程/文章 · 许可标注:未标注
@@ -828,6 +843,7 @@
 - **#1283 表情写“变化中的时间点”而不是表情名：a split second before / caught halfway / mid-motion，并让眼和嘴处在不同时间点（憋笑眼先笑、开口前嘴先动、被发现时嘴迎上来眼睛退开）** — [Kalsentic（blog.kalsenlim.com，韩语）](https://blog.kalsenlim.com/living-expression-prompts/) · 教程/文章 · 许可标注:未标注 · 次要子分类:7.1、7.4
 - **#1562 克制表情按“关键动作＋要避免”写：微笑要嘴角小幅上扬并带动下眼睑和面颊（不只动嘴）；压住的怒意落在下颌、闭合牙关和沉下来的目光；忍住的伤心是视线下垂、嘴角微沉、眼眶湿润；震惊是上眼睑抬起、眉微扬、嘴唇微启，均写明不龇牙不瞪眼** — [帧省（zhenshengai.cn）](https://www.zhenshengai.cn/guide/facial-expression-prompts) · 实测 · 许可标注:未标注 · 次要子分类:7.1、7.3
 - **#1594 表情词写成“感情种类＋程度与细微差别”：微笑、眨眼、惊讶、睡脸模型较稳，哭、怒、害羞要组合目光与嘴角来补（embarrassed expression＋blushing cheeks＋averted gaze＋slight smile）；表情词放提示词前中段，一次只定一种表情，再用氛围词（dreamy look、lonely smile）和“台词感”词组加深层次** — [イマジネーションAIスタジオWEB（imgaist.com）](https://www.imgaist.com/illustrationclass02/) · 教程/文章 · 许可标注:未标注
+- **#1626 表情指示四要素“场面与情绪原因＋2～3个外观线索（眉/目/口）＋视线与姿势＋要避免的表情”：笑脸分害羞笑/安心笑/体贴笑，困扰脸分犹豫/歉意/焦急；修正时用肯定句写“改成什么”，并分开“要变的部位”和“要保持的外貌”** — [MangaNow Media（media.manganow.ai）](https://media.manganow.ai/ai-manga-howto/ai-manga-expression-instruction-script-examples/) · 教程/文章 · 许可标注:未标注 · 次要子分类:7.1
 
 ### 7.3 视线方向(14)
 
@@ -996,10 +1012,10 @@
 
 - **#435 左右不同与特殊妆：mismatched eyeshadow、two-tone eyeshadow、hikimayu、aegyo sal** — [aiaicreate Stable Diffusionのメイクプロンプト一覧](https://aiaicreate.com/sd-prompt-makeup/) · 教程/文章 · 许可标注:未标注 · 次要子分类:17.2
 
-## 10 发型饰品(87 条)
+## 10 发型饰品(89 条)
 
 
-### 10.1 发型发色与刘海(58)
+### 10.1 发型发色与刘海(60)
 
 - **#19 发型标签分组（Danbooru 发型分类）** — [Latent Tags (Danbooru)](https://tags.latent.moe/en/g/hair_styles) · 教程/文章 · 许可标注:未标注
 - **#51 NovelAI 文档：发长/发型/刘海/呆毛分类** — [NovelAI Docs (官方文档，版权保留，仅摘要+短标签)](https://docs.novelai.net/en/image/tutorial-charactercreation/) · 官方文档 · 许可标注:官方文档版权保留(仅摘要)
@@ -1059,6 +1075,8 @@
 - **#1512 头巾（hijab）写成“颜色＋面料＋包法＋覆盖范围”四件：包法点名 classic wrap / modern turban / formal layered / one-pin / rectangular fold / sport，再交代末端搭在哪、用什么别针；只写 hijab 一个词时颜色会被场景主色带偏，发型词要整句删掉** — [EditThisPic](https://editthispic.com/edit/ai-hijab-styler) · 教程/文章 · 许可标注:未标注 · 次要子分类:4.2、10.4
 - **#1536 头发不糊成头盔要分四层写：剪裁结构（偏分背头/法式微卷/高马尾＋发冠）→发丝质感（一缕缕分开、自然光泽、额前细碎绒发）→环境力学（微风拂过、强风扫过脸、雨水打湿贴在额头、发梢滴水）→透光（逆光发丝金边、半透明发缘）** — [黄果短剧AI](https://huangguoai.run/prompts/library/character/hair-styles-and-colors-prompts) · 教程/文章 · 许可标注:未标注 · 次要子分类:5.1、5.5
 - **#1568 风吹头发要写“风从哪边来＋头发往哪边流”，并让头发、衣摆、草木同向动：正面迎风头发全贴到脑后看不出飘，改成斜侧来风让头发流向一侧；风弱只会显得乱，要写“被风大幅吹向一侧”；短发靠刘海和发梢的晃动加衣物小物补足** — [撮り方のなまえ図鑑（shot.ui-name-zukan.com）](https://shot.ui-name-zukan.com/shot/wind-hair/) · 教程/文章 · 许可标注:未标注
+- **#1600 鲨鱼夹（claw clip）盘发四组实测：发色、长度、盘法（低位扭髻、半扎、高位丸子、双扭）和针织/羊毛面料都稳，最不稳的是夹子位置和夹子本身——“at the nape”会被挪到后脑，small/medium 会画成发卡；位置要换两种说法写两遍、夹子写 large＋弧形＋齿** — [ZView Space（zview.space）](https://zview.space/articles/claw-clip-hairstyle-prompts-four-updos-tested-in-moss-image-sft/en) · 实测 · 许可标注:未标注 · 次要子分类:4.2、8.1
+- **#1616 发夹（hairclip）单标签用法：放在发型标签之后、服装之前，配“swept bangs”给发夹一个“别住刘海”的理由；模型常画成两枚或 X 形交叉一对，数量无法靠标签锁定，发色紧贴长度标签以减少夹子颜色渗到头发** — [Promtable（promtable.com）](https://promtable.com/danbooru-tags/hairclip) · 实测 · 许可标注:未标注
 
 ### 10.2 发饰与首饰(10)
 
@@ -1104,10 +1122,10 @@
 
 - **#434 眉形 11 种 + 腮红类型词基本都会变成“脸红”** — [イクログ 顔のメイクに関するプロンプト](https://ikuriblog.com/prompt-regarding-facial-makeup/) · 实测 · 许可标注:未标注
 
-## 13 道具宠物(42 条)
+## 13 道具宠物(43 条)
 
 
-### 13.1 手持物(33)
+### 13.1 手持物(34)
 
 - **#18 拿持物品：holding + 物品名配对** — [りんかワールド 饰品指南](https://rinkaillust.com/prompt-library/guide/accessory-tags/?lang=en) · 教程/文章 · 许可标注:未标注
 - **#161 holding 系道具一览（78 种）与伞扇类** — [イラストプロンプト大全 小物・持ち物](https://illustprompt.com/props) · 教程/文章 · 许可标注:未标注
@@ -1142,6 +1160,7 @@
 - **#1557 道具先分三类再放：手持类（杯、手机、瓶、盒，跟着手的握姿走）、大件类（健身器材、家具、行李、自行车，放在人旁边被使用或倚靠）、环境类（桌上的笔记本电脑、架上的蜡烛、角落的植物，人不碰它）；参考图白底、全件不裁、正面＋三分之四两角度，文字补“材质＋颜色＋大约尺寸”** — [ppl.studio](https://ppl.studio/guides/product-props-complete-guide) · 教程/文章 · 许可标注:未标注
 - **#1573 小提琴道具按真实持琴手型写：左手手腕伸直、与手背到肘成一直线且不碰琴身，拇指伸直、略在食指后方只露出指板一点，指尖竖直按弦；持弓手拇指弯曲与中指成环、拇指尖抵在弓根处，食指搭在弓杆第一、二关节之间，小指弯曲立在弓杆上方** — [Dyring Music](https://dyringmusic.com/resources/beginning-students/hand-positions/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.5
 - **#1589 关键道具当“主角道具（hero prop）”管理：先写死轮廓、材质与纹理、尺寸与手持比例、符号与磨损，单独生成一张道具清晰可见的定妆图，之后每个场景都原样复用这段核心描述，只改场景上下文（姿势、角度、天气），并用 PROP_ 标签记录用的是哪版** — [Questas 博客（blog.questas.co）](https://blog.questas.co/ai-style-chains-keeping-characters-locations-and-props-consiste) · 教程/文章 · 许可标注:未标注
+- **#1621 手持物品按物件形状选握法：小瓶精华用拇指＋食指＋中指指尖轻捏，水瓶四指包住瓶身、拇指搭在正面，扁平卡片/平板轻捏边缘；不自然的信号是五指全张开都看得见、手掌平且左右对称、物件像飘着、拇指与其他四指同向；机位按物件选俯拍/45°/平视/低角度** — [Photta（photta.app）](https://www.photta.app/ko/resources/in-hand-product-photography) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.2、6.5
 
 ### 13.2 武器(8)
 
@@ -1158,10 +1177,10 @@
 
 - **#259 脸上沾食物与食物小道具：cream on face / crumbs** — [で、AIはなんて？ 食べる・食事シーンのプロンプト一覧（食べ物との位置関係）](https://ai-nante.com/eating-prompt/) · 教程/文章 · 许可标注:未标注
 
-## 15 提示词结构与技巧(90 条)
+## 15 提示词结构与技巧(94 条)
 
 
-### 15.1 整体结构与顺序(48)
+### 15.1 整体结构与顺序(52)
 
 - **#22 Civitai 官方入门：提示词三段式结构** — [Civitai Education](https://education.civitai.com/civitais-prompt-crafting-guide-part-1-basics/) · 教程/文章 · 许可标注:未标注
 - **#62 Crody 六段式提示词结构 (Illustrious/NoobAI)** — [note.com Crody 公开文章 (无明确许可，仅摘要)](https://note.com/crody/n/nd11513bd8b48) · 教程/文章 · 许可标注:无明确许可(仅摘要/链接) · 次要子分类:17.2
@@ -1211,6 +1230,10 @@
 - **#1558 CLIP 系模型只读前 75 个 token：主体写最前、风格放第二槽，整条控制在 20–45 token；让聊天机器人“扩写”的 84 词长段落实测 107 token，配色、光线、构图全掉在截断线后；华丽词更贵（chiaroscuro 4、bioluminescent 5、16:9 也占 4）** — [Roo’s Newsletter（beehiiv）](https://roo.beehiiv.com/p/ai-art-prompts) · 实测 · 许可标注:未标注 · 次要子分类:2.4、5.7
 - **#1574 “图反推提示词”只是估计不是还原：先定目标模型再选输出格式（自然句/MJ 参数/SD 标签＋负面/JSON），出稿后逐行对图核查——删掉编造的画家、机型、地点与 CLIP Interrogator 的噪声词“arafed”，改正颜色和画幅比，补上漏掉的道具与姿势，再一次只改一处对比** — [CPN Tech（cpntech.com）](https://www.cpntech.com/image-to-prompt/) · 实测 · 许可标注:未标注 · 次要子分类:2.4、5.1
 - **#1588 多人画面把提示词分成 [Scenery]/[Interaction]/[每人一块]/[Camera] 四段：Interaction 是语义中心，写谁发起、谁回应、各自注意力在哪、关系是互相还是回避；每个人的外貌、服装、表情、姿态单独成块防串属性；描述互动比逐关节摆姿势更有效** — [Fleymen（gist.github.com）](https://gist.github.com/Fleymen/5adc2ff0b48dfb6b52ba31c70e7fb6cb) · 仓库 · 许可标注:未标注 · 次要子分类:6.1、6.6
+- **#1604 两人同框的黄金顺序“[画质]＋[整体背景]＋[第1人特征·位置]＋[第2人特征·位置]＋[禁止事项]”：SD 用 BREAK 分段并写“左边的女性/右边的女性”，颜色绑在材质上（蓝色布衣、红色金属铠甲）；Nano Banana 不认 BREAK，要写成句子：上下/左右位置、In contrast 强调对比、并明写 clear physical gap between their bodies 防止肢体融合** — [Pのアトリエ（tetsucafe.com）](https://tetsucafe.com/2025/10/12/%e3%80%90%e7%94%bb%e5%83%8f%e7%94%9f%e6%88%90ai%e3%80%91%e8%a4%87%e6%95%b0%e3%82%ad%e3%83%a3%e3%83%a9%e3%82%af%e3%82%bf%e3%83%bc%e7%94%9f%e6%88%90%e3%81%ab%e3%81%8a%e3%81%91%e3%82%8b%e5%8d%98%e8%aa%9e/) · 实测 · 许可标注:未标注 · 次要子分类:5.7
+- **#1606 德语提示词指南的五块结构“主体→动作/情境→风格→光与情绪→技术（机位、焦段、画幅、细节度）”，重要词放前；常见五错：形容词堆十五个、近景和远景同写、风格写在主体前、不固定种子盲目重抽、写在世艺术家名或商标；改图用“固定种子只改一个变量”的循环** — [kotsch.tech（news.kotsch.tech）](https://news.kotsch.tech/de/ki-bild-prompts-aufbau-techniken-2026) · 实测 · 许可标注:未标注
+- **#1622 中文生图九段公式“主体＋场景＋卖点＋风格＋构图＋光影＋材质＋色彩氛围＋排除项”：主体写到具体款式材质（“一支红色哑光口红、金属外壳”而非“口红”），卖点靠构图和场景体现而不是让模型写字，标题价格后期人工排版，要商品一致就上传参考图** — [栖影AI（qiyinghub.com）](https://qiyinghub.com/blog/ai-image-prompt-formula/) · 教程/文章 · 许可标注:未标注
+- **#1630 图像编辑提示词三段式“改什么＋保留什么＋约束”，一次只做一个目标（祛痘→光线→背景分多轮）；效果不对时不要越写越长，而是针对失败点加一句具体约束（皮肤塑料感→“保留自然肤质纹理”），避免“更真实一点”这类空形容词** — [Workstyle Evolution 生成AI（gai.workstyle-evolution.co.jp）](https://gai.workstyle-evolution.co.jp/2026/06/14/flux-kontext-photo-editing-guide/) · 教程/文章 · 许可标注:未标注
 
 ### 15.2 权重与括号语法(27)
 
@@ -1321,7 +1344,7 @@
 
 - **#165 solo 与 solo focus 的区别、防分身** — [スタジオ真榊 画像生成プロンプト大辞典（illustrious向け）](https://studiomasakaki.com/articles/10051055/) · 教程/文章 · 许可标注:未标注
 
-## 17 模型特性与参数(68 条)
+## 17 模型特性与参数(69 条)
 
 
 ### 17.1 NovelAI 特性(5)
@@ -1341,7 +1364,7 @@
 - **#494 HunyuanImage 3.0：主体与动作先写，再写画质风格、构图视角、光影氛围、技术参数；官方改写原则“客观、物理一致、由总到分”** — [Tencent-Hunyuan/HunyuanImage-3.0（Hunyuan Community License）](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0/blob/main/Hunyuan-Image3.md) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4
 - **#1358 Illustrious 习惯搬到 Anima 同种子实测：WAI/NoobAI 推荐质量词和定番负面词（5 词或 29 词）、CFG 7、下划线写法都会把画换成“另一张”，下划线变化最大；(word:1.4) 几乎无效（3.0 才见效、0.3 也不消失），BREAK 只是一个普通单词；可带走的只有标签词汇与书写顺序** — [あおくま（note.com）](https://note.com/ai_on_desk/n/n72f6f4e58dfe) · 实测 · 许可标注:未标注 · 次要子分类:18.1、18.2
 
-### 17.3 采样参数与画幅(45)
+### 17.3 采样参数与画幅(46)
 
 - **#63 Crody 推荐参数：Euler A / CFG 3–5 / 20 步 / hires 0.4–0.5** — [note.com Crody 公开文章 (无明确许可，仅摘要)](https://note.com/crody/n/nd11513bd8b48) · 教程/文章 · 许可标注:无明确许可(仅摘要/链接)
 - **#374 Z-Image：Turbo 不读负面，“不要糊”要写成正面的 crisp, sharp** — [Z-Image Prompt Builder (takato0725, GitHub Pages)](https://takato0725.github.io/Z-image-prompt-builder/) · 仓库 · 许可标注:未标注
@@ -1388,6 +1411,7 @@
 - **#1533 Qwen-Image 2.1（Qwen Research License，仅研究评测）实测：官方模板 CFG 1/25 步，作者定在 CFG 3＋负面＋APG/FreSca、euler/simple、1MP 25 步、2.5–4MP 20 步；CFG 1 会忽略负面、质感变平；换尺寸或步数差距大都会换图，先定尺寸再找种子；Turbo 8 步快 4–7 倍但会把非写实媒介拉向照片** — [stablediffusion.fr](https://stablediffusion.fr/guide/qwen-image-2-1) · 实测 · 许可标注:未标注
 - **#1581 HiDream-I1 的写法：四个文本编码器（CLIP-L、CLIP-G、T5-XXL、Llama 3.1 8B）同读一段话，计数、颜色、物体关系强而精确位置弱；写 1–4 句 30–90 词、媒介和主体放最前（T5 只读约前 128 token）；Full 版真 CFG 5、50 步负面有效，Dev（28 步）/Fast（16 步）CFG 1 负面不起作用** — [SimpliGen（simpligen.io）](https://www.simpligen.io/prompting-guides/hidream-i1) · 实测 · 许可标注:未标注 · 次要子分类:15.1、18.2
 - **#1597 FLUX.2 [flex] API 参数：guidance 1.5–10（默认 5，越高越贴提示词但写实感下降）、steps 1–50（默认 50，越高越细致）、prompt_upsampling 默认开启（会改写你的提示词）、最多 8 张参考图、宽高最小 64、seed 可复现；官方定位是文字排版与小细节保留，一般用途建议先用 [pro]** — [Black Forest Labs Docs（docs.bfl.ai）](https://docs.bfl.ai/api-reference/models/generate-or-edit-an-image-with-flux2-%5Bflex%5D) · 教程/文章 · 许可标注:未标注
+- **#1629 Qwen-Image 系参数：true_cfg_scale 推荐 4.0（1–3 更自由、5–10 更听话但不自然），文生图 50 步、编辑 40 步、低于 20 步质量差；Edit-2509/2511 另有 guidance_scale=1.0；负面不用时填单个空格 " "；只用官方 7 档分辨率（1:1=1328²、16:9=1664×928 等，约 1.5–1.8MP）** — [DeepWiki（deepwiki.com，QwenLM/Qwen-Image 文档）](https://deepwiki.com/QwenLM/Qwen-Image/2.3-configuration-and-parameters) · 实测 · 许可标注:未标注
 
 ### 17.4 LoRA 与扩展(10)
 
@@ -1407,7 +1431,7 @@
 - **#461 FLUX Kontext 编辑：简单直接、明说什么不变、一次只改一处（BFL 官方 skills，MIT）** — [black-forest-labs/skills flux1-models.md（MIT）](https://github.com/black-forest-labs/skills/blob/master/skills/flux-image-best-practices/rules/flux1-models.md) · 教程/文章 · 许可标注:MIT
 - **#577 Recraft 官方实务技巧：理解差就换通用风格或降低 Artistic level；Logo 文字太僵就开“避免文字”；内容贴边用 Frame+外扩；脸手用 Creative Upscale；矢量用 recraftv3_vector** — [Recraft Docs: Prompting and image generation / Vector art](https://www.recraft.ai/docs/best-practices/prompting-and-image-generation) · 教程/文章 · 许可标注:未标注
 
-## 18 质量与负面词(65 条)
+## 18 质量与负面词(67 条)
 
 
 ### 18.1 质量头与画质词(18)
@@ -1431,7 +1455,7 @@
 - **#1445 Anima 实测规则（266 张同种子单变量）：开头 masterpiece, best quality, score_7, safe，score_7 是画风旋钮不是品质开关；画师写成 @name 只写一位（不加 @ 时 0/4 出画风，五位时第一位也 0/4）；标签小写且逗号后空一格（无空格时雀斑/发色 0/4）；“谁在哪、光从哪来”用句子（标签 0/4、句子 4/4）；权重如 (chibi:2) 用明确级距；负面用模型卡短清单；中位长度约 56 词** — [KusArt 部落格（kusart.com）](https://kusart.com/zh-TW/blog/anima) · 实测 · 许可标注:未标注
 - **#1491 NovelAI 负面（Undesired Content）是“破坏性”的：从默认 Light/Heavy/Human Focus 预设起步、越短越好，按单张需要再补；质量词只需一个质量＋一个审美、宁可压低坏的也别过度加“好”的；被禁掉的词会连带它依赖的元素一起消失** — [NovelAI Unofficial Knowledge Base](https://tapwavezodiac.github.io/novelaiUKB/Image-Generation.html) · 教程/文章 · 许可标注:未标注 · 次要子分类:18.2
 
-### 18.2 负面词(45)
+### 18.2 负面词(47)
 
 - **#74 n714 负面提示词：解剖/肢体/质量分组** — [GitHub n714/stable-diffusion-prompt-library-zh_CN (MIT)](https://github.com/n714/stable-diffusion-prompt-library-zh_CN) · 仓库 · 许可标注:MIT
 - **#332 NoobAI 负面要排除兽人类：mammal / anthro / furry** — [Local AI Master Illustrious vs NoobAI（负面词）](https://localaimaster.com/blog/best-local-anime-image-model) · 教程/文章 · 许可标注:未标注
@@ -1478,6 +1502,8 @@
 - **#1563 负面提示词的机制决定它在哪儿有用：它替换 CFG 里的“空提示”基线，CFG=1 时完全失效（Flux、turbo/LCM 类默认如此），这类模型要把排除项改写成正面描述；SD/SDXL 上按“质量→解剖→风格”一次只加一类，别贴 40 词旧模板** — [Fancies.ai](https://fancies.ai/what-are-negative-prompts/) · 实测 · 许可标注:未标注 · 次要子分类:15.1、18.1
 - **#1579 负面词加权会“反向推色”：SDXL 实测把 12 个常用负面词全加到 1.8，白色静物的墙变红、桌布变桃色——几乎全由 monochrome、greyscale 两个词造成（越远离黑白越饱和）；其余品质词加重则整体偏黄、线和影变重；作者 526 张统计里加权负面 ≥6 词的图 13/20 崩色，结论是负面只写几个不加权的短词** — [Debimate（debimate.jp）](https://debimate.jp/notes/generative-ai/prompt-weighting/) · 实测 · 许可标注:未标注
 - **#1584 盘发＋发饰要用“背面特写”来写：先定盘发结构（低位编发盘髻、扭绳辫缠成纹理髻），再按“弧形排布的花＋点缀小花＋金属发簪”分层列发饰，并把头纱/耳饰作为边缘配角；同一提示词分别给自然语言、MJ 参数版、SD 标签版与负面词** — [AI Image Prompt Ideas（aiimagepromptideas.com）](https://aiimagepromptideas.com/prompt/bridal-braided-bun-flowers-hairstyle/) · 实测 · 许可标注:未标注 · 次要子分类:10.1、10.2
+- **#1611 负面词先分清机制：扩散模型的负面框替换 CFG 的“空提示”一侧，Flux、Qwen-Image 等新模型要开 true CFG 且大于 1 才生效；Midjourney 的 --no 等于给该部分 -0.5 权重、且逐词独立解析（--no modern clothing 被读成两个词），所以“不要什么”改写成“要什么”更稳** — [aisuitex.com（aisuitex.com）](https://aisuitex.com/negative-prompting-explained-what-not-to-do/) · 教程/文章 · 许可标注:未标注
+- **#1627 负面词的实测机制：负面预测是 CFG 的“减法基准”（结果＝负面预测＋(正面−负面)×cfg），SDXL 负面写 red 让红色像素从 7.3% 降到 0.8% 但红沙发 8 张全在；cfg=1.0 时负面完全不生效，Lightning 类低 cfg 模型别指望负面词** — [Yoshikawa Studio（yoshikawastudio.com）](https://yoshikawastudio.com/aigen-what-is-negative-prompt/) · 实测 · 许可标注:未标注
 
 ### 18.3 分级与尺度标签(1)
 
@@ -1487,10 +1513,10 @@
 
 - **#550 Risograph 常见失败与修法：颜色超过两种→重复“只两种油墨加纸色”；太干净→要错位、不匀墨、纸尘；错位太大→加 subtle** — [Naviya Blog: Risograph Print AI Prompts](https://www.naviya.chat/en/blog/risograph-print-ai-prompts) · 教程/文章 · 许可标注:未标注
 
-## 19 年龄与体型锚点(30 条)
+## 19 年龄与体型锚点(32 条)
 
 
-### 19.1 成年角色锚点(21)
+### 19.1 成年角色锚点(23)
 
 - **#4 成年角色锚点与负面词（避免学生/低龄漂移）** — [Promgrammer Camera Angles](https://www.promgrammer.com/en/guides/camera-angles) · 实测 · 许可标注:未标注 · 次要子分类:18.2
 - **#171 成年脸锚点：1woman / 1lady / mature female 与负面年龄词** — [スタジオ真榊 画像生成プロンプト大辞典（illustrious向け）（ネガティブ）](https://studiomasakaki.com/articles/10051055/) · 教程/文章 · 许可标注:未标注 · 次要子分类:18.2
@@ -1513,6 +1539,8 @@
 - **#1564 成年角色跨镜头“年龄漂移”的防法：别只写一个数字（32 years old），配一小组可见特征（成人面部比例、发型、法令纹浅痕等）存成固定“身份块”每镜复用；不要把 young/mature/youthful 这类主观词混在一句里，也别写“年轻的脸＋深皱纹”这种矛盾目标** — [RemoteWorkStack](https://remoteworkstack.net/how-to-fix-ai-characters-changing-age-during-a-video/) · 实测 · 许可标注:未标注 · 次要子分类:10.1
 - **#1580 改人物身高别写“高一点/矮一些”：给具体数值（cm）或头身比（成年人约 7 头身），写清“保留脸、服装、姿态、场景不变”和“头部大小固定、躯干与腿按成人正常比例拉长或缩短”；双人写各自身高和身高差，按人物而不是按性别标签描述** — [2048 AI 社区（2048ai.net）](https://2048ai.net/698c441254b52172bc5b1e10.html) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.1、6.6
 - **#1596 写实成年人全身像把头身比卡在 6.5:1 到 7.5:1，并同时写“从头顶到脚底完整入画”和“双脚踩地”：比例失控（像大头娃娃）和脚悬空是全身图最常见的两个翻车点，出图后先查这两项** — [Perseworks 追光工坊（perseworks.ai）](https://perseworks.ai/learn/head-body-ratio) · 教程/文章 · 许可标注:未标注 · 次要子分类:2.4
+- **#1612 成年默认画像写进 Skill：默认“30 岁左右、轻熟气质、明确成年人”，但有参考人物时以参考图的年龄观感和可见体型为准——不从图断言精确年龄、不自动改年龄、不把年轻化或重塑身材当成“修图质量提升”；体型用中性写实的整体比例词，不写低俗化描述** — [大神K（dashenk.com）](https://dashenk.com/2026/10/06/%e3%80%90%e8%bd%bb%e7%86%9f%e5%a5%b3%e3%80%91%e5%9b%be%e7%89%87%e7%94%9f%e6%88%90-skill/) · 教程/文章 · 许可标注:未标注
+- **#1628 把画风偏幼的原作角色画成成年人：在 Illustrious/WAI 上依次加 (tall female:1.4)、mature female（可加到 1.4）、broad shoulders，负面加 young 等低龄词；角色太热门压不住时把角色名标签降权到约 0.6，再按需调身材比例** — [Charsnap Docs（charsnap.gitbook.io）](https://charsnap.gitbook.io/charsnap/basics-for-everyone/image-generation/genning-adult-characters) · 教程/文章 · 许可标注:未标注
 
 ### 19.2 体型词汇(8)
 
