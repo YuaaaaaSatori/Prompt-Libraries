@@ -2,7 +2,7 @@
 
 阿燐整理的提示词资料:对公开教程、文章、仓库、实测的摘要、短提示词短语与来源链接。**许可不明或限制性许可的来源只保留摘要与链接,不转载原文。**
 
-共 1673 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/general/collected_refs.jsonl.gz`。
+共 1675 条。按「大类 → 子分类」排列;每条给出主题、来源链接、来源许可标注。摘要、提示词全文见 `data/general/collected_refs.jsonl.gz`。
 
 
 ## 1 场景主题(128 条)
@@ -972,10 +972,10 @@
 - **#263 绕开姿势名的偏见：改写成身体的物理位置** — [Kawaii Prompt Lab（Muscular Woman Princess-Carrying a Man）](https://kawaiipromptlab.com/en/tips/muscular-woman-princess-carry/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.6
 - **#303 “coherent anatomy”无效：用具体手位稳定手指** — [Kawaii Prompt Lab coherent anatomy 検証](https://kawaiipromptlab.com/tips/coherent-anatomy-test/) · 教程/文章 · 许可标注:未标注 · 次要子分类:6.5
 
-## 7 表情眼神(112 条)
+## 7 表情眼神(113 条)
 
 
-### 7.1 基础情绪表情(60)
+### 7.1 基础情绪表情(61)
 
 - **#20 NovelAI V4.5 表情标签热门清单** — [tags.gallery](https://tags.gallery/v4-5/face) · 实测 · 许可标注:未标注
 - **#69 n714 表情词库（情绪与笑容细分）** — [GitHub n714/stable-diffusion-prompt-library-zh_CN (MIT)](https://github.com/n714/stable-diffusion-prompt-library-zh_CN) · 仓库 · 许可标注:MIT · 次要子分类:7.2
@@ -1037,6 +1037,7 @@
 - **#1914 表情眼神（人物表情英文提示词图文对照表：同一底图只换表情词，附测试参数）** — [草凡博客（SD 表情提示词大全）](https://caovan.com/tuwenduizhaostable-diffusionrenwubiaoqingtishicidaquan/.html) · 实测 · 许可标注:未标注 · 次要子分类:7.2
 - **#1985 表情拆成眉/眼/口三处可见变化：Arcloop 成人角色表情指令范例** — [Arcloop Handbook](https://arcloop.ai/handbook/ja-JP/facial-expression-prompt-list) · 教程/文章 · 许可标注:未标注 · 次要子分类:7.2、7.4
 - **#1995 表情标签总表：按情绪/微笑/得意/惊吓分组的 Danbooru 脸部标签** — [Cosbooru Wiki](https://cos.booru.nl/wiki_pages/tag_group:face_tags) · 教程/文章 · 许可标注:未标注
+- **#2061 中文表情词表：微笑类、情绪类、泪水与脸红的英文 tag 对照** — [UIED学习社区：Stable Diffusion 常见通用咒语提示词-人物-属性（2）](https://www.uied.cn/posts/36948) · 教程/文章 · 许可标注:未标注 · 次要子分类:7.2
 
 ### 7.2 笑容与害羞红晕(11)
 
@@ -1655,7 +1656,7 @@
 
 - **#165 solo 与 solo focus 的区别、防分身** — [スタジオ真榊 画像生成プロンプト大辞典（illustrious向け）](https://studiomasakaki.com/articles/10051055/) · 教程/文章 · 许可标注:未标注
 
-## 17 模型特性与参数(89 条)
+## 17 模型特性与参数(90 条)
 
 
 ### 17.1 NovelAI 特性(5)
@@ -1666,7 +1667,7 @@
 - **#371 从 V4.5 迁移到 NovelAI V5 的五步核对** — [イツキ AI Laboratory NovelAI V5 移行の5ステップ](https://note.com/itsuki_ailab/n/na3cc80de57a0?hl=en) · 实测 · 许可标注:未标注
 - **#1565 NovelAI V4.5/V5 的语法不是 SD：权重写 1.3::tag :: 或 {{tag}}，(tag:1.3) 会当垃圾文本；质量开关已在末尾自动补 masterpiece 等，别手写重复；负权重 -1::hat :: 可移除物件、-1::monochrome :: 找回颜色；预设负面里已含 film grain 等时正面写它不生效** — [AniworldAI](https://aniworldai.org/engine/nai/agents.md) · 教程/文章 · 许可标注:未标注
 
-### 17.2 Illustrious/NoobAI/Anima 特性(8)
+### 17.2 Illustrious/NoobAI/Anima 特性(9)
 
 - **#330 三大底模的质量串与参数对照：Illustrious / NoobAI / Pony** — [ModelTrends Illustrious, NoobAI and Pony prompting](https://modeltrends.ai/ai-model-guides/illustrious-pony-prompting-tags) · 教程/文章 · 许可标注:未标注
 - **#334 WAI-Illustrious 九条规则实测：真正起作用的只有分级、成年、内容词** — [SirenRender Illustrious Prompt Guide: 9 Rules Tested](https://prompts.sirenrender.com/illustrious/prompt-guide/) · 实测 · 许可标注:未标注
@@ -1676,6 +1677,7 @@
 - **#1358 Illustrious 习惯搬到 Anima 同种子实测：WAI/NoobAI 推荐质量词和定番负面词（5 词或 29 词）、CFG 7、下划线写法都会把画换成“另一张”，下划线变化最大；(word:1.4) 几乎无效（3.0 才见效、0.3 也不消失），BREAK 只是一个普通单词；可带走的只有标签词汇与书写顺序** — [あおくま（note.com）](https://note.com/ai_on_desk/n/n72f6f4e58dfe) · 实测 · 许可标注:未标注 · 次要子分类:18.1、18.2
 - **#1773 模型特性与参数（动漫系模型的质量标签与负面词各不相同）：Illustrious 前置 masterpiece, best quality, very aesthetic, absurdres；NoobAI 用 newest 年份标签和 safe 分级；Animagine 4.0 质量词放末尾；Pony V6 用 score_9 链且必须 clip skip 2；Anima 可标签与句子混写；质量词是训练时打的标，不能跨模型照搬** — [philipjkim 博客（philipjkim.cc）](https://philipjkim.cc/posts/20261106-anime-ai-image-guide-02/) · 教程/文章 · 许可标注:未标注 · 次要子分类:18.1
 - **#1929 模型特性与参数（Pony V6 / Illustrious / NoobAI / Animagine 四个 SDXL 动漫微调各用各的方言：score 前缀、标签顺序、CFG 与 clip skip）** — [Andrew's Notebook（Pony 与社区微调）](https://andrewaltimit.github.io/Documentation/docs/ai-ml/pony-and-finetunes.html) · 教程/文章 · 许可标注:未标注
+- **#2017 WAI-illustrious 常用参数：25步/DPM++ 2M/CFG6，方图1080×1080再裁剪** — [LodenHu 博客](https://www.lodenhu.com/post/ai-drawing-prompts-list) · 实测 · 许可标注:未标注 · 次要子分类:17.3
 
 ### 17.3 采样参数与画幅(62)
 
